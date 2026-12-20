@@ -8,7 +8,7 @@ const frontendRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), 
 const assetsRoot = path.join(frontendRoot, "public", "images", "menu", "additional");
 const outputPath = path.join(frontendRoot, "src", "additionalDishes.json");
 const apiUrl = "https://commons.wikimedia.org/w/api.php";
-const userAgent = "HeraKitchenMenu/1.0 (local food catalog)";
+const userAgent = "RoshuiGhorMenu/1.0 (local food catalog)";
 const delay = (milliseconds) => new Promise((resolve) => setTimeout(resolve, milliseconds));
 
 const additionalFoods = [

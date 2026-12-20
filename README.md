@@ -1,4 +1,4 @@
-# hera_kithen — Food Delivery
+# RoshuiGhor — Food Delivery
 
 A food ordering website with a React + Vite frontend and a Django REST API backed by PostgreSQL.
 

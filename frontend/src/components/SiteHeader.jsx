@@ -9,9 +9,9 @@ function SiteHeader({ itemCount = 0, onOpenCart = () => {} }) {
   return (
     <>
       <header className="site-header">
-        <Link className="brand" to="/" aria-label="hera_kithen home">
-          <span className="brand-mark">h<span>.</span></span>
-          <span className="brand-name">hera_kithen<span>®</span><small>GOOD FOOD, GOOD MOOD</small></span>
+        <Link className="brand" to="/" aria-label="RoshuiGhor home">
+          <span className="brand-mark">r<span>.</span></span>
+          <span className="brand-name">RoshuiGhor<span>®</span><small>GOOD FOOD, GOOD MOOD</small></span>
         </Link>
         <nav className={`main-nav ${mobileMenu ? "nav-open" : ""}`}>
           <Link className={pathname === "/menu" ? "nav-active" : ""} to="/menu" onClick={() => setMobileMenu(false)}>Explore menu</Link>

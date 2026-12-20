@@ -86,7 +86,7 @@ function App() {
     <div className="site-shell">
       <div className="announcement">
         <Sparkles size={14} />
-        <span>Your first order gets <strong>15% off</strong> — use code <strong>HELLOHERA</strong></span>
+        <span>Your first order gets <strong>15% off</strong> — use code <strong>HELLOROSHUI</strong></span>
         <ArrowRight size={14} />
       </div>
 
@@ -174,7 +174,7 @@ function App() {
         </section>
 
         <section className="promo-section" id="about">
-          <div className="promo-copy"><span className="promo-kicker">A LITTLE LOVE, ON US</span><h2>First bite?<br /><em>It's our treat.</em></h2><p>Get 15% off your first order. Good food is even better when it's a good deal.</p><button className="promo-code" onClick={() => { navigator.clipboard?.writeText("HELLOHERA"); setNotice("HELLOHERA copied — enjoy your first order!"); window.setTimeout(() => setNotice(""), 2500); }}><span>HELLOHERA</span><span>Copy code <ArrowUpRight size={13} /></span></button></div>
+          <div className="promo-copy"><span className="promo-kicker">A LITTLE LOVE, ON US</span><h2>First bite?<br /><em>It's our treat.</em></h2><p>Get 15% off your first order. Good food is even better when it's a good deal.</p><button className="promo-code" onClick={() => { navigator.clipboard?.writeText("HELLOROSHUI"); setNotice("HELLOROSHUI copied — enjoy your first order!"); window.setTimeout(() => setNotice(""), 2500); }}><span>HELLOROSHUI</span><span>Copy code <ArrowUpRight size={13} /></span></button></div>
           <div className="promo-art"><img src="/images/menu/mutton-biryani.jpg" alt="Mutton biryani" /><a className="promo-image-credit" href="https://commons.wikimedia.org/wiki/File:Mutton_biryani.JPG" target="_blank" rel="noreferrer">Photo source & license</a><span className="promo-burst"><strong>15%</strong><small>OFF YOUR<br />FIRST BITE</small></span><span className="promo-doodle">good food<br />is good mood <span>↗</span></span></div>
         </section>
 
